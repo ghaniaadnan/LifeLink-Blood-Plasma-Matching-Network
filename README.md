@@ -1,4 +1,4 @@
-LifeLink — Blood & Plasma Donor Matching Network
+#LifeLink — Blood & Plasma Donor Matching Network
 LifeLink is an offline, Python-based academic project that helps coordinate blood and plasma requests between donors, hospitals, and blood banks.
 
 Problem statement
